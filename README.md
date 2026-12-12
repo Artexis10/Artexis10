@@ -2,59 +2,43 @@
 
 # Hugo Ander Kivi
 
-Founder of [Substrate Systems OÜ](https://substratesystems.io)
-
-Local-first infrastructure for owned machines, memory, and source-grounded AI.
+Founder of [Substrate Systems](https://substratesystems.io). I design and build AI systems end to end, from the architecture to production operations.
 
 [![Substrate Systems](https://img.shields.io/badge/Substrate%20Systems-substratesystems.io-111111?style=flat-square)](https://substratesystems.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-profile-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hugo-ander-kivi/)
 [![Email](https://img.shields.io/badge/Email-founder%40substratesystems.io-334155?style=flat-square)](mailto:founder@substratesystems.io)
-[![GitHub](https://img.shields.io/badge/GitHub-Artexis10-24292f?style=flat-square&logo=github)](https://github.com/Artexis10)
 
 </div>
 
-## Current Work
+## What I'm building
 
-<table>
-<tr>
-<td width="33%" valign="top">
+### [Evermatter](https://github.com/substrate-systems/evermatter)
+
+Memory for AI agents. Sources, append-only evidence, and the history of every conclusion stay in files you own. It works out what your agent needs for each turn, flags stale and conflicting knowledge for review, and reads video, audio, and images. Claude, ChatGPT, Codex, and Cursor use it over MCP.
+
+Python, MCP, PyPI, self-hosted or [Evermatter Cloud](https://evermatter.ai)
 
 ### [Q](https://useq.ai)
 
-AI knowledge infrastructure for creators and teams. Turn source libraries into cited Q&A systems that keep answers connected to the material they came from.
+An operating system for creators. Q learns a creator's voice from their videos, podcasts, and writing, answers their community in that voice with citations to the exact second, and runs replies, email, and automations around it.
 
-<strong>Shape:</strong> multi-tenant, self-hostable, product system
+Multi-tenant platform built with Python, FastAPI, Next.js, PostgreSQL, pgvector, and Kubernetes.
 
-</td>
-<td width="33%" valign="top">
+### [Endstate](https://github.com/substrate-systems/endstate)
 
-### [Endstate](https://github.com/Artexis10/endstate)
+Endstate restores apps and supported settings on a Windows PC from a portable profile. Endstate Cloud offers an optional end-to-end encrypted backup of that profile. MakeUseOf and IT-Connect reviewed Endstate.
 
-Declarative Windows machine backup and restore. Capture installed apps and settings so a fresh machine can be rebuilt intentionally.
+Go engine, [Tauri desktop app](https://github.com/substrate-systems/endstate-gui), Apache-2.0
 
-<strong>Shape:</strong> Go, Tauri, Apache-2.0
-
-</td>
-<td width="33%" valign="top">
-
-### [Exomem](https://github.com/Artexis10/exomem)
-
-External memory for Codex, Claude Code, and other MCP clients over your own Markdown/Obsidian vault, with hybrid search and multimodal indexing.
-
-<strong>Shape:</strong> Python, MCP, PyPI
-
-</td>
-</tr>
-</table>
-
-## Through-Line
+## How I work
 
 - Owned data over opaque platforms
-- Local-first systems with clear escape hatches
 - AI that cites, remembers, and can be audited
 - Software that survives handoff, interruption, and time
+- Every change gets an independent review, and every practice has to earn its place: [engineering-practices](https://github.com/Artexis10/engineering-practices)
 
-## Contact
+## Writing
 
-- Email: [founder@substratesystems.io](mailto:founder@substratesystems.io)
-- Web: [substratesystems.io](https://substratesystems.io)
-- Reddit: [u/Artexis1](https://www.reddit.com/user/Artexis1)
+- [Governance as compression](https://substratesystems.io/blog/governance-as-compression)
+- [Lazy loading vs. instruction-following](https://substratesystems.io/blog/lazy-loading-vs-instruction-following)
+- [We cannot decrypt your data](https://substratesystems.io/blog/we-cannot-decrypt-your-data)
